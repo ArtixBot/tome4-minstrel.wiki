@@ -1,0 +1,4 @@
+- Come up with ideas and implement all abilities for the Minstrel class, including class and generic talents.
+- Debug all abilities (test for edge cases, etc.) to reduce number of errors.
+- Add icons, possibly sfx to each ability.
+- Balance class!
